@@ -1,5 +1,5 @@
 # nginx reverse proxy image: listens on port 80, forwards to the "app" container.
-# Ultimately , I may add more functionality here, so I added the wiring; also,
+# Ultimately, I may add more functionality here, so I added the wiring; also,
 # I want the name of the app itself to be variable so that the proxy configuration
 # can be an argument or environment variable.
 #
